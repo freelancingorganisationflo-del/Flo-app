@@ -14,7 +14,7 @@ export default defineConfig({
     port: 5001,
     strictPort: true,
     host: "0.0.0.0",
-    allowedHosts: [".monkeycode-ai.live"],
+    allowedHosts: [".monkeycode-ai.live", ".replit.dev", ".replit.app"],
     proxy: {
       "/api": {
         target: "http://localhost:8000",
@@ -25,7 +25,7 @@ export default defineConfig({
   preview: {
     port: 5001,
     host: "0.0.0.0",
-    allowedHosts: [".monkeycode-ai.live"],
+    allowedHosts: [".monkeycode-ai.live", ".replit.dev", ".replit.app"],
     proxy: {
       "/api": {
         target: "http://localhost:8000",
